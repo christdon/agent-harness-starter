@@ -1,6 +1,6 @@
 # agent-harness-starter
 
-[![CI](https://github.com/mikkoatienza/agent-harness-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/mikkoatienza/agent-harness-starter/actions/workflows/ci.yml)
+[![CI](https://github.com/christdon/agent-harness-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/christdon/agent-harness-starter/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 A small, pluggable framework for running **coding agents** safely:
@@ -22,8 +22,8 @@ The harness around an agent (the spec it receives, the checks its output must pa
 
 ## Quickstart
 ```bash
-pip install "git+https://github.com/mikkoatienza/agent-harness-starter"
-# optional providers:  pip install "agent-harness-starter[openai] @ git+https://github.com/mikkoatienza/agent-harness-starter"
+pip install "git+https://github.com/christdon/agent-harness-starter"
+# optional providers:  pip install "agent-harness-starter[openai] @ git+https://github.com/christdon/agent-harness-starter"
 
 agent-harness init                       # writes a commented harness.yaml
 agent-harness ticket ticket.md           # check how a ticket parses
@@ -34,7 +34,7 @@ Exit codes for `run`: `0` released, `3` awaiting approval, `1` anything else.
 
 ### Try the end-to-end demo
 ```bash
-git clone https://github.com/mikkoatienza/agent-harness-starter && cd agent-harness-starter
+git clone https://github.com/christdon/agent-harness-starter && cd agent-harness-starter
 pip install -e ".[dev]"
 python examples/run_demo.py
 ```
