@@ -26,7 +26,7 @@ dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.5", "mypy>=1.10", "types-PyYAML"]
 agent-harness = "agent_harness.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/mikkoatienza/agent-harness-starter"
+Homepage = "https://github.com/christdon/agent-harness-starter"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/agent_harness"]
